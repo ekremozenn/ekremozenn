@@ -19,6 +19,7 @@
 
 - 💼 Full stack developer with **4+ years** of professional experience
 - 🏗️ I enjoy designing clean, layered architectures (Clean Architecture, SOLID, DI)
+- 🧩 Interested in **DDD**, **CQRS** and design patterns — see [OrderingService](https://github.com/ekremozenn/OrderingService) and [DesignPatterns](https://github.com/ekremozenn/DesignPatterns)
 - ⚙️ Building RESTful APIs with **ASP.NET Core** and modern UIs with **React**
 - 🌱 Always learning and improving my craft
 
@@ -40,27 +41,34 @@
 
 ### 📌 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ekremozenn/TurkishValidators"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=TurkishValidators&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ekremozenn/AspNetCore.Idempotency"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=AspNetCore.Idempotency&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ekremozenn/LinkShortener"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=LinkShortener&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ekremozenn/D1-TECH"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=D1-TECH&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/ekremozenn/MarsRover"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=MarsRover&theme=tokyonight&hide_border=true" /></a>
-</p>
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/ekremozenn/OrderingService"><img src="assets/cards/OrderingService.svg" alt="OrderingService" /></a></td>
+    <td><a href="https://github.com/ekremozenn/DesignPatterns"><img src="assets/cards/DesignPatterns.svg" alt="DesignPatterns" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ekremozenn/TurkishValidators"><img src="assets/cards/TurkishValidators.svg" alt="TurkishValidators" /></a></td>
+    <td><a href="https://github.com/ekremozenn/AspNetCore.Idempotency"><img src="assets/cards/AspNetCore.Idempotency.svg" alt="AspNetCore.Idempotency" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ekremozenn/LinkShortener"><img src="assets/cards/LinkShortener.svg" alt="LinkShortener" /></a></td>
+    <td><a href="https://github.com/ekremozenn/D1-TECH"><img src="assets/cards/D1-TECH.svg" alt="D1-TECH" /></a></td>
+  </tr>
+</table>
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ekremozenn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekremozenn&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ekremozenn&theme=tokyonight&hide_border=true" />
+  <img height="165" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+  <img height="165" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ekremozenn&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com?user=ekremozenn&theme=tokyonight&hide_border=true" alt="Streak" />
 </p>
 
 ### 🐍 Contribution Snake
