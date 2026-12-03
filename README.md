@@ -41,6 +41,9 @@
 ### 📌 Featured Projects
 
 <p align="center">
+  <a href="https://github.com/ekremozenn/TurkishValidators"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=TurkishValidators&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/ekremozenn/AspNetCore.Idempotency"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=AspNetCore.Idempotency&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/ekremozenn/LinkShortener"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=LinkShortener&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/ekremozenn/D1-TECH"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=D1-TECH&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/ekremozenn/MarsRover"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ekremozenn&repo=MarsRover&theme=tokyonight&hide_border=true" /></a>
 </p>
